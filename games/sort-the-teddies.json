@@ -10,14 +10,14 @@
     "simulation",
     "co-op"
   ],
-  "logoImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/sort-the-teddies/logo.png",
-  "bgImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/sort-the-teddies/background.png",
+  "logoImage": "https://content.headarrow.com/media/152b31f381901047e323b29449a221101a128195/assets/sort-the-teddies/logo.png",
+  "bgImage": "https://content.headarrow.com/media/e210dbc034ca8f1b92edda6b790bc4faa8388d1d/assets/sort-the-teddies/background.png",
   "releaseDate": "2027-01-15",
-  "releaseTba": true,
+  "releaseTba": false,
   "description": "Sort up to 4,022 teddies in a two-floor toy shop, solo or in online co-op for up to 5 players. Complete shelves, earn perks and find legendary teddies.",
   "links": [
     {
-      "label": "Steam",
+      "label": "",
       "url": "https://store.steampowered.com/app/5711360/",
       "icon": "fa-brands fa-steam"
     }
