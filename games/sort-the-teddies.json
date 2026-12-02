@@ -1,23 +1,24 @@
 {
-  "title": "Delivery Keeper",
+  "title": "Sort The Teddies",
   "gameType": "game",
   "parentGame": "",
   "developer": [
-    "keeplr"
+    "pocket-collector"
   ],
   "categories": [
     "casual",
-    "simulation"
+    "simulation",
+    "co-op"
   ],
-  "logoImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/delivery-keeper/logo.png",
-  "bgImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/delivery-keeper/background.png",
-  "releaseDate": "2027-01-22",
+  "logoImage": "https://content.headarrow.com/media/152b31f381901047e323b29449a221101a128195/assets/sort-the-teddies/logo.png",
+  "bgImage": "https://content.headarrow.com/media/e210dbc034ca8f1b92edda6b790bc4faa8388d1d/assets/sort-the-teddies/background.png",
+  "releaseDate": "2027-01-15",
   "releaseTba": false,
-  "description": "Sort and deliver up to 639 objects in 1940s New York. Read addresses, fill district carts, load the van and deliver letters and parcels to 26 buildings.",
+  "description": "Sort up to 4,022 teddies in a two-floor toy shop, solo or in online co-op for up to 5 players. Complete shelves, earn perks and find legendary teddies.",
   "links": [
     {
-      "label": "Steam",
-      "url": "https://store.steampowered.com/app/5798390/",
+      "label": "",
+      "url": "https://store.steampowered.com/app/5711360/",
       "icon": "fa-brands fa-steam"
     }
   ]
