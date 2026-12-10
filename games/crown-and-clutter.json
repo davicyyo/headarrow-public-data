@@ -10,14 +10,14 @@
     "simulation",
     "co-op"
   ],
-  "logoImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/crown-and-clutter/logo.png",
-  "bgImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/crown-and-clutter/background.png?v=86165345b699",
+  "logoImage": "https://content.headarrow.com/media/235cd76fb27a7262a759719becbb8b0d437a0bcc/assets/crown-and-clutter/logo.png",
+  "bgImage": "https://content.headarrow.com/media/e7106a1fda0b78d923c59d3cb77dd0fac827a346/assets/crown-and-clutter/background.png",
   "releaseDate": "2027-01-25",
-  "releaseTba": true,
+  "releaseTba": false,
   "description": "Tidy up to 20,000 objects in a medieval castle, alone or with up to 3 friends in online co-op. Carry plates, swords and books back to their places, complete rooms, earn coins and unlock upgrades that make tidying faster, easier and more magical.",
   "links": [
     {
-      "label": "Steam",
+      "label": "",
       "url": "https://store.steampowered.com/app/5839730/",
       "icon": "fa-brands fa-steam"
     }
