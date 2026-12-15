@@ -1,0 +1,30 @@
+{
+  "title": "Winky!: Feed The World",
+  "gameType": "game",
+  "parentGame": "",
+  "developer": [
+    "winky"
+  ],
+  "categories": [
+    "3d",
+    "cooking",
+    "automation",
+    "incremental",
+    "management",
+    "multiplayer",
+    "simulation",
+    "strategy"
+  ],
+  "logoImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/winky-feed-the-world/logo.png",
+  "bgImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/winky-feed-the-world/steam/library_hero_3840x1240.png",
+  "releaseDate": "2027-01-29",
+  "releaseTba": false,
+  "description": "Open an empty burger joint and cook every order by hand: grill, stack, wrap and serve. Hire a crew, then build machine lines, giant hoppers and export docks until your burgers feed all eight billion people on Earth. Solo or online co-op for up to four.",
+  "links": [
+    {
+      "label": "",
+      "url": "https://store.steampowered.com/app/4953560/Winky_Feed_The_World/",
+      "icon": "fa-brands fa-steam"
+    }
+  ]
+}
