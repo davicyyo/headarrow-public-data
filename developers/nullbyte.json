@@ -1,6 +1,12 @@
 {
   "name": "Nullbyte",
   "role": "Developer",
-  "avatarImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/1797553303838-nullbyte.jpg",
-  "links": []
+  "avatarImage": "https://content.headarrow.com/media/e7f89418b6f9bb9f8f8fcee996a4cd16c3d936a6/assets/1797553303838-nullbyte.jpg",
+  "links": [
+    {
+      "name": "Steam",
+      "icon": "fa-brands fa-steam",
+      "url": "https://store.steampowered.com/search/?developer=Nullbyte"
+    }
+  ]
 }
