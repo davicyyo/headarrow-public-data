@@ -1,0 +1,25 @@
+{
+  "title": "Hotel Keeper",
+  "gameType": "game",
+  "parentGame": "",
+  "developer": [
+    "keeplr"
+  ],
+  "categories": [
+    "simulation",
+    "casual",
+    "indie"
+  ],
+  "logoImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/hotel-keeper/logo.png",
+  "bgImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/hotel-keeper/background.png",
+  "releaseDate": "2027-02-12",
+  "releaseTba": false,
+  "description": "A cozy first-person organizing simulator in a grand hotel. Make beds, set tables and sort 2,091 objects across five floors. Unlock helpful skills, restore order at your own pace in Cozy mode, or race the clock in Hardcore.",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/5916500/",
+      "icon": "fa-brands fa-steam"
+    }
+  ]
+}
