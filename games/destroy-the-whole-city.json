@@ -1,0 +1,26 @@
+{
+  "title": "Destroy the Whole City",
+  "gameType": "game",
+  "parentGame": "",
+  "developer": [
+    "nullbyte"
+  ],
+  "categories": [
+    "action",
+    "simulation",
+    "casual",
+    "incremental"
+  ],
+  "logoImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/destroy-the-whole-city/logo.png",
+  "bgImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/destroy-the-whole-city/background.png",
+  "releaseDate": "2027-02-19",
+  "releaseTba": false,
+  "description": "Destroy a city made of 21 million voxels in this first-person incremental destruction game. Smash buildings voxel by voxel, feed the rubble to a hungry galaxy and upgrade from bare fists to a nuclear bomb. Keep going until nothing is left standing.",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/5949530/",
+      "icon": "fa-brands fa-steam"
+    }
+  ]
+}
