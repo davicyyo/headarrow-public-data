@@ -1,7 +1,7 @@
 {
   "heros": [
+    "train-keeper.json",
     "sort-in-silence.json",
-    "lets-build-together.json",
-    "video-game-store-tidy-up.json"
+    "lets-build-together.json"
   ]
 }
