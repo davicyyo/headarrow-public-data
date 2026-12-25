@@ -1,0 +1,26 @@
+{
+  "title": "Cure Humanity",
+  "gameType": "game",
+  "parentGame": "",
+  "developer": [
+    "nullbyte"
+  ],
+  "categories": [
+    "action",
+    "indie",
+    "casual",
+    "incremental"
+  ],
+  "logoImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/cure-humanity/logo.png",
+  "bgImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/cure-humanity/background.png",
+  "releaseDate": "2027-03-19",
+  "releaseTba": false,
+  "description": "Fight zombies in the bay of a sealed laboratory, cut them apart and feed their remains to a machine. Buy weapons and tools, research a cure and survive each wave. If you die without an amulet, you lose the whole game.",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/5971060/",
+      "icon": "fa-brands fa-steam"
+    }
+  ]
+}
