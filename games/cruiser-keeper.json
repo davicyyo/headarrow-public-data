@@ -1,0 +1,25 @@
+{
+  "title": "Cruiser Keeper",
+  "gameType": "game",
+  "parentGame": "",
+  "developer": [
+    "keeplr"
+  ],
+  "categories": [
+    "simulation",
+    "casual",
+    "indie"
+  ],
+  "logoImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/cruiser-keeper/logo.png",
+  "bgImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/cruiser-keeper/background.png",
+  "releaseDate": "2027-03-05",
+  "releaseTba": false,
+  "description": "A cozy first-person organizing simulator aboard an ocean liner. Lay tables, make beds, fill shelves and put up to 2,015 objects back in place across 17 rooms before she reaches port. Unlock helpful skills and go at your own pace, or race the clock in Hardcore mode.",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/5987300/",
+      "icon": "fa-brands fa-steam"
+    }
+  ]
+}
