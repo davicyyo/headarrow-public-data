@@ -11,11 +11,11 @@
     "relaxing",
     "builder"
   ],
-  "logoImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/1787258196417-logo-transparent.png",
-  "bgImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/1787258201658-background.png",
+  "logoImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/sim-builder/logo.png",
+  "bgImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/sim-builder/background.png",
   "releaseDate": "",
   "releaseTba": true,
-  "description": "Build homes, shape lots, decorate interiors, connect plots into a small town, and share your creations through Steam Workshop in a construction-focused sandbox for creative builders.",
+  "description": "Build houses with walls at any angle, curved walls, pools drawn by hand and furniture of any size. Dig basements as deep as you like, raise hills and lay out the streets around your lot. Start from an empty plot, generate a house, renovate a ruin or build for a client.",
   "links": [
     {
       "label": "",
