@@ -1,5 +1,7 @@
 {
   "title": "Mushroom Collector",
+  "gameType": "game",
+  "parentGame": "",
   "developer": [
     "samuel-de-pablo"
   ],
@@ -10,8 +12,8 @@
     "adventure",
     "platformer"
   ],
-  "logoImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/1778095283018-logo.png",
-  "bgImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/1778095295073-mushroombg.png",
+  "logoImage": "https://content.headarrow.com/media/e5156e3d1b32f54d85e3f4871bb019a7ed68f0c2/assets/1778095283018-logo.png",
+  "bgImage": "https://content.headarrow.com/media/4cbdf1129f8e64cee41e7564729152afd7d1499a/assets/1778095295073-mushroombg.png",
   "releaseDate": "",
   "releaseTba": true,
   "description": "Explore ever-changing worlds in search of strange, stylized mushrooms. Each discovery is unique. Once collected, it’s added to your journal and never appears again. Track rare finds, learn their spawn patterns, and complete your collection while living in your floating home between expeditions.",
