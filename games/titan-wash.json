@@ -1,0 +1,24 @@
+{
+  "title": "Titan Wash",
+  "gameType": "game",
+  "parentGame": "",
+  "developer": [
+    "goodasnew"
+  ],
+  "categories": [
+    "simulation",
+    "casual"
+  ],
+  "logoImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/titan-wash/logo.png",
+  "bgImage": "https://raw.githubusercontent.com/davicyyo/headarrow-public-data/main/assets/titan-wash/background.png",
+  "releaseDate": "2028-01-01",
+  "releaseTba": true,
+  "description": "Pressure-wash three 100-meter rescue robots in this relaxing third-person cleaning sim. Start with a sponge on a muddy boot, strap into a harness to free a seized fist, then walk across the palm you just opened. Complete your objectives and cash out at 85% clean or go for a flawless finish.",
+  "links": [
+    {
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/6062520/",
+      "icon": "fa-brands fa-steam"
+    }
+  ]
+}
